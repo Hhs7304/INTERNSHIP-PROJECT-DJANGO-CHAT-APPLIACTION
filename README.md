@@ -62,6 +62,19 @@ LLM_API_KEY=your-nvidia-api-key
 LLM_BASE_URL=https://integrate.api.nvidia.com/v1
 LLM_MODEL=meta/llama-3.3-70b-instruct
 ```
+**Note:** Restart the Django server after changing `.env` or environment variables.
+
+## Troubleshooting
+
+If the assistant immediately replies `"I'm unable to answer right now. Please try again shortly."`, it is usually caused by a configuration or API key issue in `.env`:
+
+- **Invalid or missing API key:** Verify `LLM_API_KEY` (or `NVIDIA_API_KEY`) is set and valid for your chosen provider.
+- **Unsupported `LLM_PROVIDER`:** `chat/llm.py` supports `nvidia`, `openai`, or `openai-compatible`.
+- **URL or model typo:** Check `LLM_API_BASE` (e.g., `https://integrate.api.nvidia.com/v1`) and `LLM_MODEL` for typos.
+- **Server not restarted:** Django's auto-reloader does not reload `.env`—stop (`Ctrl+C`) and restart `runserver` after editing `.env`.
+- **Check the terminal:** Look for `AI reply unavailable: <reason>` in the Django server logs for the exact error.
+- **Provider or network issues:** Even when everything is configured correctly, an API may occasionally fail to fetch a response due to unavoidable reasons such as rate limits, temporary provider outages, or network/timeout issues.
+
 
 > **Note:** Restart the Django server after changing `.env` or environment variables.
 
