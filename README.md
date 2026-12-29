@@ -71,11 +71,5 @@ SQLite and server-rendered Django templates are the requested lightweight stack.
 The included settings and Django development server are intended for a local run. The project ZIP contains source and migrations. Running `migrate` creates your own database.
 
 
-## Linting
 
-Run `pylint` with `pylint-django`:
-
-```powershell
-python -m pylint --load-plugins=pylint_django --django-settings-module=config.settings chat config manage.py
-```
 
