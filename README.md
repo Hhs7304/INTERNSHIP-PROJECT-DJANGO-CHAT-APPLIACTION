@@ -48,7 +48,7 @@ DJANGO_SECRET_KEY=your-secret-key
 LLM_PROVIDER=gemini
 LLM_API_KEY=your-gemini-api-key
 LLM_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai/
-LLM_MODEL=gemini-2.5-flash
+LLM_MODEL=gemini-3.5-flash
 ```
 
 ### Using NVIDIA (default)
