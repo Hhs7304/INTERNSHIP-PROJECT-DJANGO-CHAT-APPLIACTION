@@ -69,3 +69,13 @@ For a follow-up, the browser submits a form to the selected thread's URL. The vi
 SQLite and server-rendered Django templates are the requested lightweight stack. Logout uses Django's built-in session authentication. Automatic titles from the first prompt, recent-first sorting, an API context limit of 20 stored messages, plain-text rendering, and one complete reply per send are choices for this implementation. AI replies use NVIDIA by default, with a generic fallback when the provider is unavailable.
 
 The included settings and Django development server are intended for a local run. The project ZIP contains source and migrations. Running `migrate` creates your own database.
+
+
+## Linting
+
+Run `pylint` with `pylint-django`:
+
+```powershell
+python -m pylint --load-plugins=pylint_django --django-settings-module=config.settings chat config manage.py
+```
+
