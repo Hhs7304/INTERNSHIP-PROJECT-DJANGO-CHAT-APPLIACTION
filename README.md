@@ -1,4 +1,4 @@
-# Django Chat
+# Django Chat(threadline)
 
 A ChatGPT-like web application built with Django, SQLite, and server-rendered templates. It supports user signup, login, persistent chat thread history, and continuing past conversations with an OpenAI-compatible LLM provider (such as Gemini or NVIDIA).
 
